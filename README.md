@@ -1,8 +1,8 @@
 # Whisper Website (`whisper-website`)
 
-Private infrastructure repository for Whisper's future official website, documentation, downloads, and decentralized invitation gateway.
+Official website for Whisper, a self-hosted voice chat project in development.
 
-> **Status:** Private design preview. GitHub Pages remains disabled per project policy. No release artifacts are published. Features, documentation, security, download and join pages describe planned capabilities, not verified implementations.
+> **Status:** Website preview. The application is not publicly released. The invitation handoff is available for integration testing; native client and server validation remain pending.
 
 ## Directory Structure
 
@@ -46,10 +46,10 @@ To test project-subdirectory routing locally, serve the parent directory or moun
 
 ## Invitation gateway
 
-The browser handoff implements the versioned transport in [INVITATION_PROTOCOL.md](INVITATION_PROTOCOL.md). Native application and server integration are pending. Run `node --test tests/invite.test.cjs` to check transport framing (Node is required for tests only). Use synthetic invitations for local tests. Do not deploy or share real links yet.
+The browser handoff implements the versioned transport in [INVITATION_PROTOCOL.md](INVITATION_PROTOCOL.md). Native application and server integration are pending. Run `node --test tests/invite.test.cjs` to check transport framing (Node is required for tests only). Use synthetic invitations for local tests. Do not share production invitation secrets until integration is validated.
 
-## Privacy & Deployment Guardrails
+## Deployment guardrails
 
-- Keep this repository **private** unless explicitly authorized to publish.
-- Do not enable GitHub Pages or add public deployment workflows prematurely.
-- Do not include analytics, third-party trackers, or private Whisper application source code.
+- Publish only the website; keep the application and server source private until separately authorized.
+- Do not include analytics, third-party trackers, private application code or real invitation secrets.
+- Do not claim that the application is released or that invitation redemption has passed end-to-end testing until verified.

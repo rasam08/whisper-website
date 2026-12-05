@@ -4,7 +4,7 @@ Status: implemented website handoff; native client and group-server integration 
 
 ## Transport
 
-- Website: `https://rasam08.github.io/whisper-website/join/#v1.<payload>` (future deployment URL, not live). Configurable official base URL; future custom domains must not break existing invites.
+- Website: `https://rasam08.github.io/whisper-website/join/#v1.<payload>` (official website URL after deployment). Configurable official base URL; future custom domains must not break existing invites.
 - Local test: `http://127.0.0.1:8080/join/#v1.<payload>`
 - Native deep link: `whisper://join/v1/<payload>`
 - Manual import: `v1.<payload>`, or the full official HTTPS invite or native URI.
@@ -51,4 +51,4 @@ The browser does not prove that a link is valid, unexpired or safe. URL fragment
 - Cold start and already running app; explicit click only; manual import; app absent; clipboard blocked; reload; private site preview; GitHub project subpath.
 - Two unrelated group servers: invitation succeeds only at the correct server, invalid pin/TLS or group mismatch prevents secret transmission; expired, revoked and exhausted tokens fail; concurrent single-use redemption admits only one; retries and optional approval are safe.
 - No credentials in logs, crash reports, URL queries, persistent browser storage or telemetry.
-- No public deployment or release until explicitly approved.
+- Public website preview is separate from application release. Do not distribute production invites until integration and security tests pass.
