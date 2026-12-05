@@ -33,3 +33,11 @@ nav a[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-o
 .join-page .page-body .glass{margin-bottom:24px}
 @media(max-width:680px){.interior main{width:calc(100% - 36px);padding:0}.interior .hero:after{background:linear-gradient(90deg,#090b0ed9,#090b0ea6)}.page-head{padding-top:39px}.page-body dl>div{grid-template-columns:1fr;gap:4px}.page-body .glass{padding:18px}.page-body h2{font-size:20px}.join-page .page-head{padding-top:38px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+/* Invitation handoff */
+[hidden]{display:none!important}
+.join-page .page-body .actions{gap:9px}
+#manual-copy{margin-top:18px}
+#manual-copy label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}
+#invite-code{width:100%;border:1px solid #ffffff30;border-radius:7px;background:#090b0e;color:var(--text);font:13px ui-monospace,Consolas,monospace;padding:10px;outline-offset:4px}
+#invite-status:empty{display:none}

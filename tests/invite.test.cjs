@@ -1,0 +1,10 @@
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const {parseFragment,MAX_PAYLOAD}=require("../js/invite-protocol.js");
+const fixture={version:1,server:"https://group.example.com:8443",group_id:"example-group",server_identity:"sha256:"+Buffer.alloc(32,1).toString("base64url"),token:Buffer.alloc(32,2).toString("base64url")};
+const payload=Buffer.from(JSON.stringify(fixture),"utf8").toString("base64url");
+test("canonical v1 transport",()=>assert.deepEqual(parseFragment("#v1."+payload),{status:"ready",code:"v1."+payload,deepLink:"whisper://join/v1/"+payload}));
+test("empty and skip link",()=>{for(const input of ["","#main"])assert.equal(parseFragment(input).status,"empty")});
+test("unknown version",()=>assert.equal(parseFragment("#v2."+payload).status,"unsupported"));
+test("malformed input",()=>{for(const input of ["#v1.","#v1.A","#v1.AB","#v1.AAB","#v1.AA=","#v1.AA%20","#v1.AA/","#v1.AA?x=1","#v1.AA#x","#v1.AA\n","#v1."+"A".repeat(MAX_PAYLOAD+1),null])assert.equal(parseFragment(input).status,"invalid",String(input).slice(0,40))});
+test("browser does not claim semantic validity",()=>assert.equal(parseFragment("#v1.AA").status,"ready"));

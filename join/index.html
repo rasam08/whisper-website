@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
 <meta name="description" content="Whisper — Join a group. Private development preview.">
 <title>Join a group — Whisper</title>
 <link rel="stylesheet" href="../css/site.css">
@@ -14,9 +15,11 @@
 <div class="hero">
 <canvas id="atmosphere" aria-hidden="true"></canvas>
 <header><div class="wrap"><a class="brand" href="../" aria-label="Whisper home"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15h4l4-9 5 18 5-18 4 9h4"/></svg>whisper.</a><nav aria-label="Main navigation"><a href="../features/">Features</a><a href="../docs/">Docs</a><a href="../security/">Security</a><a href="../download/">Download</a><a href="../join/" aria-current="page">Join</a></nav></div></header>
-<main id="main"><div class="page-head"><p class="kicker">In development</p><h1>Join a group</h1><p>To join a group, you need an invitation from its owner or someone allowed to invite you.</p></div><div class="page-body"><section class="glass"><h2>Joining is not available yet</h2><p>You will be able to open group invitations in Whisper from this page once the feature is ready.</p><div class="actions"><a class="button primary" href="../download/">Download information</a><a class="button" href="../docs/">Documentation</a></div></section><section><h2>How joining will work</h2><ol><li>Receive an invitation from someone you trust.</li><li>Open the invitation in Whisper and check which group you are joining.</li><li>Confirm that you want to join. The group's server will check your invitation.</li></ol></section><p>You will also be able to enter an invitation directly in Whisper. This website will not join groups on your behalf.</p></div></main>
+<main id="main"><div class="page-head"><p class="kicker">In development</p><h1>Join a group</h1></div><div class="page-body"><section class="glass" aria-labelledby="invite-title"><h2 id="invite-title">Have an invitation?</h2><p id="invite-description">Open the link sent by your group owner, or enter your invitation directly in Whisper.</p><div class="actions"><button class="button primary" id="open-whisper" type="button" hidden>Open in Whisper</button><a class="button" href="../download/">Download Whisper</a><button class="button" id="copy-invite" type="button" hidden>Copy invitation code</button></div><div id="manual-copy" hidden><label for="invite-code">Invitation code</label><input id="invite-code" type="text" readonly autocomplete="off" spellcheck="false" autocapitalize="off" aria-describedby="invite-status"></div><p class="status" id="invite-status" role="status" aria-live="polite"></p><noscript><p>JavaScript is required to open invitations from this page. You can use the original invitation link directly in Whisper.</p></noscript></section><p>Whisper will check your invitation before you join. If you need to install the app first, reopen your original invitation link afterward.</p></div></main>
 <footer class="bottom"><div class="wrap"><div class="links"><a href="../">Home</a><span>Private development preview</span></div><div class="atmosphere"><button id="pause" type="button" aria-pressed="false">Pause animation</button></div></div></footer>
 </div>
+<script src="../js/invite-protocol.js" defer></script>
+<script src="../js/join.js" defer></script>
 <script src="../js/site.js" defer></script>
 </body>
 </html>
