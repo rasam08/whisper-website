@@ -2,7 +2,7 @@
 
 Private infrastructure repository for Whisper's future official website, documentation, downloads, and decentralized invitation gateway.
 
-> **Status:** Private structural scaffold only. GitHub Pages is **disabled**, no release artifacts are published, and visual design is intentionally deferred.
+> **Status:** Private design preview. GitHub Pages remains disabled per project policy. No release artifacts are published. Features, documentation, security, download and join pages describe planned capabilities, not verified implementations.
 
 ## Directory Structure
 
@@ -20,6 +20,10 @@ Private infrastructure repository for Whisper's future official website, documen
 - `css/` — Stylesheets
 - `js/` — Client-side scripts (zero tracking/analytics)
 - `.nojekyll` — Disables Jekyll processing for future static GitHub Pages deployment
+
+## Visual design
+
+All six pages share the single Celestial Fold atmosphere via `css/site.css` and `js/site.js`. The renderer contains one embedded source artwork, cached optical sprites, reduced-resolution rendering, a pause control, reduced-motion handling and visibility suspension. No third-party assets or network calls are required. The invitation gateway intentionally does not parse, store, transmit or redeem invitation payloads yet.
 
 ## URL Compatibility
 

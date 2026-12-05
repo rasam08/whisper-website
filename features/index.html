@@ -1,26 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Features — Whisper</title>
-  <link rel="stylesheet" href="../css/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Whisper — Features. Private development preview.">
+<title>Features — Whisper</title>
+<link rel="stylesheet" href="../css/site.css">
 </head>
-<body>
-  <header>
-    <nav aria-label="Primary">
-      <a href="../">Whisper</a>
-      <a href="../features/">Features</a>
-      <a href="../security/">Security</a>
-      <a href="../download/">Download</a>
-      <a href="../docs/">Docs</a>
-      <a href="../join/">Join</a>
-    </nav>
-  </header>
-  <main>
-    <h1>Features</h1>
-    <p>Placeholder for Whisper's feature overview.</p>
-  </main>
-  <script src="../js/site.js" defer></script>
+<body class="interior">
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+<canvas id="atmosphere" aria-hidden="true"></canvas>
+<header><div class="wrap"><a class="brand" href="../" aria-label="Whisper home"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15h4l4-9 5 18 5-18 4 9h4"/></svg>whisper.</a><nav aria-label="Main navigation"><a href="../features/" aria-current="page">Features</a><a href="../docs/">Docs</a><a href="../security/">Security</a><a href="../download/">Download</a><a href="../join/">Join</a></nav></div></header>
+<main id="main"><div class="page-head"><p class="kicker">In development</p><h1>Features</h1><p>Voice communications for teams, with optional tools for controlling your audio. The following describes the intended feature set, not a release checklist.</p></div><div class="page-body"><section><h2>Communications</h2><dl><div><dt>Team channels</dt><dd>Talk within your team and use configurable keybinds to address other authorized channels or all teams.</dd></div><div><dt>Priority audio</dt><dd>Allow important transmissions to take priority, with adjustable ducking of other voices.</dd></div><div><dt>Voice controls</dt><dd>Open mic, push-to-talk, push-to-mute, per-user volume and audio device settings.</dd></div><div><dt>Group management</dt><dd>Self-hosted groups, invitation-based membership, roles and channel permissions.</dd></div><div><dt>In-game overlay</dt><dd>A configurable, minimal speaking indicator that can be positioned and adjusted independently.</dd></div></dl></section><section><h2>Optional components</h2><dl><div><dt>Soundboard</dt><dd>Import clips, assign keybinds and select playback destinations.</dd></div><div><dt>Media player</dt><dd>Local playback, playlists and independent headphone or game audio routing.</dd></div><div><dt>Voice changer</dt><dd>Traditional pitch and formant effects; local neural conversion is a separate planned component.</dd></div><div><dt>Virtual audio routing</dt><dd>Route selected audio into supported games or applications while keeping core voice capture independent.</dd></div></dl></section><section><h2>Appearance</h2><p>Animated silk, optical and hybrid backgrounds, a customizable color theme, reduced-motion settings and adjustable rendering quality.</p></section><p>Optional components are designed not to be required by other participants. Core-only users should be able to communicate with users who install additional tools.</p></div></main>
+<footer class="bottom"><div class="wrap"><div class="links"><a href="../">Home</a><span>Private development preview</span></div><div class="atmosphere"><button id="pause" type="button" aria-pressed="false">Pause animation</button></div></div></footer>
+</div>
+<script src="../js/site.js" defer></script>
 </body>
 </html>

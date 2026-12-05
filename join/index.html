@@ -1,36 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Join a Group — Whisper</title>
-  <link rel="stylesheet" href="../css/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Whisper — Join a group. Private development preview.">
+<title>Join a group — Whisper</title>
+<link rel="stylesheet" href="../css/site.css">
 </head>
-<body>
-  <header>
-    <nav aria-label="Primary">
-      <a href="../">Whisper</a>
-      <a href="../features/">Features</a>
-      <a href="../security/">Security</a>
-      <a href="../download/">Download</a>
-      <a href="../docs/">Docs</a>
-      <a href="../join/">Join</a>
-    </nav>
-  </header>
-  <main>
-    <h1>Whisper Invitation Gateway (Reserved)</h1>
-    <p>This route is reserved for Whisper's decentralized invitation gateway. The invitation protocol is not implemented here yet.</p>
-    <section aria-labelledby="reserved-capabilities">
-      <h2 id="reserved-capabilities">Reserved Integration Points</h2>
-      <ul>
-        <li>Fragment-based invitation payloads (<code>#...</code>, never transmitted in HTTP requests).</li>
-        <li>Native Whisper deep links (<code>whisper://...</code>).</li>
-        <li>Installation fallback for users without Whisper installed.</li>
-        <li>Manual invitation import instructions.</li>
-        <li>Decentralized server-side invitation validation against the host group server.</li>
-      </ul>
-    </section>
-  </main>
-  <script src="../js/site.js" defer></script>
+<body class="interior join-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+<canvas id="atmosphere" aria-hidden="true"></canvas>
+<header><div class="wrap"><a class="brand" href="../" aria-label="Whisper home"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15h4l4-9 5 18 5-18 4 9h4"/></svg>whisper.</a><nav aria-label="Main navigation"><a href="../features/">Features</a><a href="../docs/">Docs</a><a href="../security/">Security</a><a href="../download/">Download</a><a href="../join/" aria-current="page">Join</a></nav></div></header>
+<main id="main"><div class="page-head"><p class="kicker">In development</p><h1>Join a group</h1><p>Whisper groups are independently hosted. An invitation from the group owner or an authorized member is required.</p></div><div class="page-body"><section class="glass"><h2>Invitation gateway not yet available</h2><p>This page is reserved for opening group invitations in Whisper. The client and server integration is still in development.</p><p class="status">No invitation is processed or validated by this page.</p><div class="actions"><a class="button primary" href="../download/">Download information</a><a class="button" href="../docs/">Documentation</a></div></section><section><h2>How joining will work</h2><ol><li>Receive an invitation from someone you trust.</li><li>Open it in Whisper and review the destination group and server identity.</li><li>Confirm the join request. The group server will validate the invitation and decide whether to admit you.</li></ol></section><p>The future website gateway will hand off invitations locally, with a manual import fallback. It will not authorize membership or connect you to a server automatically.</p></div></main>
+<footer class="bottom"><div class="wrap"><div class="links"><a href="../">Home</a><span>Private development preview</span></div><div class="atmosphere"><button id="pause" type="button" aria-pressed="false">Pause animation</button></div></div></footer>
+</div>
+<script src="../js/site.js" defer></script>
 </body>
 </html>

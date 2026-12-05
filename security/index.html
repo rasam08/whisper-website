@@ -1,26 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Security — Whisper</title>
-  <link rel="stylesheet" href="../css/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Whisper — Security. Private development preview.">
+<title>Security — Whisper</title>
+<link rel="stylesheet" href="../css/site.css">
 </head>
-<body>
-  <header>
-    <nav aria-label="Primary">
-      <a href="../">Whisper</a>
-      <a href="../features/">Features</a>
-      <a href="../security/">Security</a>
-      <a href="../download/">Download</a>
-      <a href="../docs/">Docs</a>
-      <a href="../join/">Join</a>
-    </nav>
-  </header>
-  <main>
-    <h1>Security</h1>
-    <p>Placeholder for Whisper's threat model, cryptographic architecture notes, and security disclosure policy.</p>
-  </main>
-  <script src="../js/site.js" defer></script>
+<body class="interior">
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+<canvas id="atmosphere" aria-hidden="true"></canvas>
+<header><div class="wrap"><a class="brand" href="../" aria-label="Whisper home"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15h4l4-9 5 18 5-18 4 9h4"/></svg>whisper.</a><nav aria-label="Main navigation"><a href="../features/">Features</a><a href="../docs/">Docs</a><a href="../security/" aria-current="page">Security</a><a href="../download/">Download</a><a href="../join/">Join</a></nav></div></header>
+<main id="main"><div class="page-head"><p class="kicker">In development</p><h1>Security</h1><p>Whisper is being designed around self-hosted infrastructure, controlled membership and independent server identity. These are design objectives, not an audit or a guarantee of implemented security.</p></div><div class="page-body"><section><h2>Trust model</h2><dl><div><dt>Group servers</dt><dd>Each group operates independently. Hosting a server does not make it part of an official Whisper service.</dd></div><div><dt>Server identity</dt><dd>The client is intended to authenticate the destination server before admission. An official invitation URL alone is not proof that a group is trustworthy.</dd></div><div><dt>Voice confidentiality</dt><dd>Client-side encryption and key management are design objectives. Protocol details and supported guarantees require validation before release.</dd></div></dl></section><section><h2>Invitations</h2><p>The proposed invitation gateway uses a URL fragment for a locally handled invitation payload. The group server—not this website—will authorize redemption, enforce expiration and usage limits, and support revocation.</p><p>A complete invite can be a bearer secret. Share it only with its intended recipient. URL fragments are normally excluded from HTTP requests but remain accessible to browser scripts, extensions and recipients.</p></section><section><h2>Privacy</h2><p>The website uses local assets and does not include analytics, a central membership database or external scripts. The intended voice architecture does not require the website for ongoing group communications.</p></section><section><h2>Release verification and reporting</h2><p>Release signatures, checksums, the formal threat model and a vulnerability reporting process will be documented before public release. No security audit or verified end-to-end encryption claim is made here.</p></section></div></main>
+<footer class="bottom"><div class="wrap"><div class="links"><a href="../">Home</a><span>Private development preview</span></div><div class="atmosphere"><button id="pause" type="button" aria-pressed="false">Pause animation</button></div></div></footer>
+</div>
+<script src="../js/site.js" defer></script>
 </body>
 </html>
