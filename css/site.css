@@ -41,3 +41,19 @@ nav a[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-o
 #manual-copy label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}
 #invite-code{width:100%;border:1px solid #ffffff30;border-radius:7px;background:#090b0e;color:var(--text);font:13px ui-monospace,Consolas,monospace;padding:10px;outline-offset:4px}
 #invite-status:empty{display:none}
+
+/* Contact form */
+.contact-page main{align-items:stretch}
+.contact-page .privacy{margin-top:18px}
+.contact-page .field{margin-top:16px;min-width:0}
+.contact-page .field label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}
+.contact-page .field input,.contact-page .field select,.contact-page .field textarea{display:block;width:100%;border:1px solid #ffffff30;border-radius:7px;background:#090b0e;color:var(--text);font:inherit;font-size:14px;line-height:1.5;padding:10px 12px;transition:border-color .35s var(--ease)}
+.contact-page .field textarea{resize:vertical;min-height:120px}
+.contact-page .field :is(input,select,textarea):hover{border-color:#ffffff60}
+.contact-page .field :is(input,select,textarea):focus-visible{outline:2px solid white;outline-offset:2px}
+.contact-page .field-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-page .hint{font-size:12px;line-height:1.6;color:var(--muted);margin-top:8px}
+.contact-page .button:disabled{opacity:.45;cursor:default;transform:none}
+.contact-page #contact-title:focus{outline:none}
+#contact-status:empty{display:none}
+@media(max-width:680px){.contact-page .field-pair{grid-template-columns:1fr;gap:0}}
